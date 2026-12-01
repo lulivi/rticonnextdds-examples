@@ -23,7 +23,7 @@ on:
 
 jobs:
   lint-python:
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-latest
     name: Lint job
     steps:
       - uses: actions/checkout@v2
