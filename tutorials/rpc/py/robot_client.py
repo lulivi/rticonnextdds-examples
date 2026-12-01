@@ -24,7 +24,9 @@ async def main():
     participant = dds.DomainParticipant(domain_id=0)
     client = RobotControlClient(participant, "MyRobotControl")
 
-    await client.wait_for_service_async(dds.Duration(20)) # Available in Connext 7.5.0+
+    await client.wait_for_service_async(
+        dds.Duration(20)
+    )  # Available in Connext 7.5.0+
 
     print("Calling walk_to...")
     result = await client.walk_to(
