@@ -13,9 +13,7 @@ def receive_data(sock):
 
 def main():
     if len(sys.argv) != 2:
-        print(
-            "Usage: python3 read_shape_from_socket.py <port>"
-        )
+        print("Usage: python3 read_shape_from_socket.py <port>")
         return
 
     # Input arguments
@@ -26,7 +24,7 @@ def main():
     with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:
         try:
             # Bind the socket to listen on the specified port
-            sock.bind(('', port))
+            sock.bind(("", port))
             print(f"Listening for shape data on port {port}...")
 
             while True:
@@ -35,7 +33,9 @@ def main():
                 
                 # Print the received shape data
                 samples_received += 1
-                print(f"Sample #{samples_received} from {addr}: x={x}, y={y}, size={size}")
+                print(
+                    f"Sample #{samples_received} from {addr}: x={x}, y={y}, size={size}"
+                )
 
         except KeyboardInterrupt:
             print("\nExiting...")
