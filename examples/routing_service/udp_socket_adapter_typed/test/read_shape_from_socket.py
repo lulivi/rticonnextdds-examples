@@ -30,7 +30,7 @@ def main():
             while True:
                 # Receive data from the socket
                 x, y, size, addr = receive_data(sock)
-                
+
                 # Print the received shape data
                 samples_received += 1
                 print(
