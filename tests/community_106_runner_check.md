@@ -1,3 +1,3 @@
 # Runner check
 
-This file is used to test the Markdown workflow.
+This file is used to test the Markdown pull request workflow.
